@@ -1,0 +1,149 @@
+/* Enter your styles here */
+* {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  background-color: rgb(243, 195, 147);
+  align-items: center;
+  color: #333;
+}
+
+button {
+  cursor: pointer;
+}
+
+.card {
+  width: 92%;
+  max-width: 475px;
+  box-shadow: 0px 8px 5px rgba(0, 0, 0, 0.09);
+}
+
+.card-heading {
+  padding: 1rem;
+  border-top-left-radius: 0.7rem;
+  border-top-right-radius: 0.7rem;
+  background-color: white;
+  display: flex;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.card-icon {
+  font-size: 1.25rem;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 0.3rem;
+  height: 2.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 2.25rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.card-heading p {
+  font-size: 0.9rem;
+  color: #787878;
+}
+
+.btn-close {
+  margin-left: auto;
+  align-self: start;
+  border: 0;
+  background-color: transparent;
+  font-size: 1.75rem;
+  cursor: pointer;
+  color: black;
+}
+
+.btn-close:hover {
+  color: rgb(215, 135, 55);
+}
+
+.card-seats {
+  background-color: white;
+  padding: 3rem 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.seat-counter {
+  font-size: 5rem;
+}
+
+.btn {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  background-color: transparent;
+  height: 2.5rem;
+  width: 2.5rem;
+  font-size: 1.5rem;
+  border-radius: 0.3rem;
+}
+
+.btn:hover {
+  border-color: black;
+}
+
+.card-totals {
+  background-color: white;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+  border-top: 1px solid rgba(0, 0, 0, 0.07);
+  padding: 1.5rem;
+}
+
+.card-totals h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-totals h3 > span {
+  color: #a4a4a4;
+  font-weight: 400;
+}
+
+.card-buttons {
+  padding: 1.5rem;
+  border-bottom-left-radius: 0.7rem;
+  border-bottom-right-radius: 0.7rem;
+  background-color: white;
+  display: flex;
+  gap: 1rem;
+}
+
+.card-buttons .btn {
+  height: auto;
+  flex: 1;
+  width: auto;
+  font-size: 1.05rem;
+  padding: 0.8rem;
+  text-transform: capitalize;
+}
+
+.card-buttons .btn:hover,
+.card-buttons .btn:focus {
+  border-color: red;
+}
+
+#btn-confirm {
+  background-color: green;
+  color: white;
+}
+
+#btn-confirm:hover,
+#btn-confirm:focus {
+  background-color: forestgreen;
+  border-color: forestgreen;
+}

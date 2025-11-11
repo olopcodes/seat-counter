@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seat Counter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="card-heading">
+        <span class="card-icon">
+          <ion-icon name="person-add-outline"></ion-icon>
+        </span>
+        <div>
+          <h2>Purchase seats</h2>
+          <p>Select how many seats you need.</p>
+        </div>
+        <button class="btn-close">
+          <ion-icon name="close-outline"></ion-icon>
+        </button>
+      </div>
+      <div class="card-seats">
+        <button id="btn-decrease" class="btn">-</button>
+        <p class="seat-counter">0</p>
+        <button id="btn-increase" class="btn">+</button>
+      </div>
+      <div class="card-totals">
+        <h3>Price per seat <span>$10</span></h3>
+        <h3>Total <span class="total">$0</span></h3>
+      </div>
+      <div class="card-buttons">
+        <button id="btn-cancel" class="btn">cancel</button>
+        <button id="btn-confirm" class="btn">confirm</button>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
